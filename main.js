@@ -8,7 +8,7 @@ var DENSITIES = {
   "heavy cream": 1.006, "cocoa powder": 0.363, "lentils (dry)": 0.811, "quinoa (dry)": 0.719,
   "shredded cheddar": 0.478, "chocolate chips": 0.719, "rice (dry)": 0.782, "rolled oats": 0.342,
   "beaten egg": 1.027, "corn syrup": 1.390, "powdered sugar": 0.492, "brown sugar (packed)": 0.915,
-  "vegetable oil": 0.920, "dry pasta": 0.393
+  "vegetable oil": 0.920, "dry pasta": 0.393, "plain yogurt": 1.036
 };
 function showError(id, msg){ var el=document.getElementById(id); if(el){ el.textContent=msg; el.setAttribute("role","alert"); el.style.display="block"; } }
 function hideError(id){ var el=document.getElementById(id); if(el){ el.style.display="none"; } }
